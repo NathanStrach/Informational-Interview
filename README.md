@@ -44,8 +44,8 @@ Robotic palletizing systems where products come down a conveyor, a robot stacks 
 
 ## Advice
 **"Don't get a job just to have a job."**
--Issam took the first job he was offered because he needed money
--If you are able, hold out until you receive a job offer for something that interests you
+- Issam took the first job he was offered because he needed money
+- If you are able, hold out until you receive a job offer for something that interests you
 
 ---
 
